@@ -1,59 +1,124 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WOODORA - Furniture Store</title>
+
+    <title>WOODORA | Modern Furniture Store</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Discover stylish and modern furniture at WOODORA. Explore sofas, beds, tables and chairs to make your home beautiful.">
+    <meta name="keywords" content="WOODORA, furniture store, modern furniture, sofas, beds, tables, chairs">
+    <meta name="author" content="WOODORA">
+
+    <!-- Social Media Preview Tags -->
+    <meta property="og:title" content="WOODORA | Modern Furniture Store">
+    <meta property="og:description" content="Make your home beautiful with stylish and comfortable furniture.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Website Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%238b5e3c'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='white' font-family='Arial'%3EW%3C/text%3E%3C/svg%3E">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- HEADER -->
+
     <header>
-        <div class="logo">WOODORA<span>.</span></div>
+        <div class="logo">
+            WOODORA<span>.</span>
+        </div>
 
         <nav>
-            <a href="#home">Home</a>
-            <a href="#shop">Shop</a>
-            <a href="#categories">Categories</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+            <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#shop"><i class="fa-solid fa-store"></i> Shop</a>
+            <a href="#categories"><i class="fa-solid fa-layer-group"></i> Categories</a>
+            <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+            <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
         </nav>
 
         <div class="cart" onclick="openCart()">
-            🛒 <span id="cart-count">0</span>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span id="cart-count">0</span>
         </div>
     </header>
 
+    <!-- HERO SECTION -->
+
     <section class="hero" id="home">
+
         <div class="hero-content">
-            <p class="tagline">MAKE YOUR HOME BEAUTIFUL</p>
+
+            <p class="tagline">
+                <i class="fa-solid fa-star"></i>
+                MAKE YOUR HOME BEAUTIFUL
+            </p>
+
             <h1>Design Your<br>Dream Space</h1>
+
             <p>
                 Discover beautiful furniture that makes
                 your home comfortable and stylish.
             </p>
-            <a href="#shop" class="btn">SHOP NOW</a>
+
+            <a href="#shop" class="btn">
+                SHOP NOW <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
         </div>
+
     </section>
 
+    <!-- CATEGORIES -->
+
     <section class="categories" id="categories">
+
         <h2>Explore Categories</h2>
         <p>Find the perfect furniture for every space.</p>
 
         <div class="category-list">
-            <div class="category">Sofas</div>
-            <div class="category">Beds</div>
-            <div class="category">Tables</div>
-            <div class="category">Chairs</div>
+
+            <div class="category">
+                <i class="fa-solid fa-couch"></i>
+                Sofas
+            </div>
+
+            <div class="category">
+                <i class="fa-solid fa-bed"></i>
+                Beds
+            </div>
+
+            <div class="category">
+                <i class="fa-solid fa-table"></i>
+                Tables
+            </div>
+
+            <div class="category">
+                <i class="fa-solid fa-chair"></i>
+                Chairs
+            </div>
+
         </div>
+
     </section>
 
+    <!-- SHOP SECTION -->
+
     <section class="shop" id="shop">
+
         <h2>Our Products</h2>
         <p>Beautiful furniture for your beautiful home.</p>
 
         <div class="shop-controls">
+
             <input
                 type="text"
                 id="search-input"
@@ -67,23 +132,63 @@
                 <option value="tables">Tables</option>
                 <option value="chairs">Chairs</option>
             </select>
+
         </div>
 
         <div class="products" id="product-list"></div>
+
     </section>
 
+    <!-- ABOUT SECTION -->
+
     <section class="about" id="about">
+
         <h2>About WOODORA</h2>
+
         <p>
             We bring style, comfort and quality together
             to make your home special.
         </p>
+
+        <div class="about-features">
+
+            <div>
+                <i class="fa-solid fa-gem"></i>
+                <h3>Quality Products</h3>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Easy Shopping</h3>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-heart"></i>
+                <h3>Made With Care</h3>
+            </div>
+
+        </div>
+
     </section>
 
+    <!-- FOOTER -->
+
     <footer id="contact">
-        <h2>WOODORA.</h2>
+
+        <h2>WOODORA<span>.</span></h2>
+
         <p>Make Your Home Beautiful.</p>
-        <p>© 2026 WOODORA | All Rights Reserved</p>
+
+        <div class="footer-icons">
+            <i class="fa-solid fa-house"></i>
+            <i class="fa-solid fa-couch"></i>
+            <i class="fa-solid fa-heart"></i>
+        </div>
+
+        <p class="copyright">
+            © 2026 WOODORA | All Rights Reserved
+        </p>
+
     </footer>
 
     <!-- CART SIDE PANEL -->
@@ -152,25 +257,35 @@
 
     </div>
 
-    
-<!-- Product Details Popup -->
-<div class="product-details-overlay" id="product-details-overlay">
-    <div class="product-details-box">
-        <button class="details-close" onclick="closeProductDetails()">✕</button>
+    <!-- PRODUCT DETAILS POPUP -->
 
-        <img id="details-image" src="" alt="Product Image">
+    <div class="product-details-overlay" id="product-details-overlay">
 
-        <div class="details-info">
-            <h2 id="details-name"></h2>
-            <h3 id="details-price"></h3>
-            <p id="details-category"></p>
-            <p id="details-description"></p>
+        <div class="product-details-box">
 
-            <button id="details-cart-btn">Add to Cart</button>
+            <button class="details-close" onclick="closeProductDetails()">✕</button>
+
+            <img id="details-image" src="" alt="Product Image">
+
+            <div class="details-info">
+
+                <h2 id="details-name"></h2>
+                <h3 id="details-price"></h3>
+                <p id="details-category"></p>
+                <p id="details-description"></p>
+
+                <button id="details-cart-btn">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    Add to Cart
+                </button>
+
+            </div>
+
         </div>
-    </div>
-</div>
 
-<script src="script.js"></script>
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 </html>

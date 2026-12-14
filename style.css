@@ -612,3 +612,259 @@ footer p {
         margin-top: 5px;
     }
 }
+
+/* =================================
+   WOODORA PROFESSIONAL DESIGN
+================================= */
+
+/* NAVIGATION ICONS */
+
+nav a i {
+    margin-right: 6px;
+    color: #b58a55;
+    font-size: 14px;
+}
+
+nav a {
+    font-weight: 600;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+}
+
+/* CART ICON */
+
+.cart {
+    cursor: pointer;
+    color: #8b5e3c;
+    transition: 0.3s;
+}
+
+.cart:hover {
+    background: #b58a55;
+    color: white;
+    transform: scale(1.05);
+}
+
+#cart-count {
+    background: #8b5e3c;
+    color: white;
+    padding: 3px 7px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* HERO BUTTON */
+
+.btn {
+    border-radius: 4px;
+    letter-spacing: 1px;
+}
+
+.btn i {
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover i {
+    transform: translateX(5px);
+}
+
+/* CATEGORY ICONS */
+
+.category {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.category i {
+    font-size: 38px;
+    color: #8b5e3c;
+}
+
+.category:hover i {
+    color: white;
+}
+
+/* PRODUCT CARDS */
+
+.product-card {
+    position: relative;
+    border: 1px solid #eee8df;
+    transition: 0.3s ease;
+}
+
+.product-card img {
+    display: block;
+    transition: 0.4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.04);
+}
+
+.product-card {
+    cursor: pointer;
+}
+
+/* PRODUCT TAGS */
+
+.product-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    z-index: 2;
+    padding: 7px 12px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.new {
+    background: #557b55;
+}
+
+.sale {
+    background: #b94c3b;
+}
+
+.best-seller {
+    background: #b58a55;
+}
+
+/* PRODUCT BUTTON ICON */
+
+.product-info button {
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.product-info button i {
+    margin-right: 7px;
+}
+
+.product-info button:hover {
+    background: #b58a55;
+    letter-spacing: 0.5px;
+}
+
+/* ABOUT FEATURES */
+
+.about-features {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.about-features div {
+    min-width: 150px;
+    padding: 20px;
+}
+
+.about-features i {
+    font-size: 32px;
+    color: #b58a55;
+    margin-bottom: 15px;
+}
+
+.about-features h3 {
+    font-size: 15px;
+    color: #342b24;
+}
+
+/* FOOTER */
+
+footer h2 span {
+    color: #b58a55;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.footer-icons i {
+    font-size: 20px;
+    color: #b58a55;
+    transition: 0.3s;
+}
+
+.footer-icons i:hover {
+    color: white;
+    transform: translateY(-4px);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    margin-top: 20px !important;
+    font-size: 13px;
+}
+
+/* CHECKOUT BUTTON */
+
+.checkout-btn {
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    background: #684329;
+}
+
+/* PRODUCT DETAILS BUTTON */
+
+#details-cart-btn {
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#details-cart-btn:hover {
+    background: #684329;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .about-features {
+        gap: 15px;
+    }
+
+    nav a i {
+        font-size: 12px;
+    }
+
+    .product-badge {
+        font-size: 9px;
+        padding: 6px 9px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .about-features {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer-icons {
+        gap: 20px;
+    }
+
+    .category i {
+        font-size: 30px;
+    }
+}
